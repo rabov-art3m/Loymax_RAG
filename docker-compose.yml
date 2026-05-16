@@ -1,0 +1,10 @@
+services:
+  loymax_rag_app:
+    build:
+      context: .
+      dockerfile: dockerfiles/Dockerfile.api
+    ports:
+      - "8000:8000"
+    env_file:
+      - configs/.env
+    restart: unless-stopped
